@@ -1,7 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import WorkList from '../../components/WorkList.astro';
-import { works } from '../../data/site';
+import { works, kanjinou } from '../../data/site';
 
 const products = works.filter((w) => w.group === 'product');
 const collabs = works.filter((w) => w.group === 'collab');
@@ -15,7 +15,7 @@ const collabs = works.filter((w) => w.group === 'collab');
 		<p class="label"><b>Works</b> — Products, writing, collaborations</p>
 		<h1>作ったものと、<br />関わっているもの。</h1>
 		<p class="lead">
-			公開・開発中の個人プロダクト、開発知見を公開しているガイド、チームやコミュニティでの取り組みを、担当した範囲が分かる形で並べています。
+			公開中の個人プロダクト、開発知見をまとめたガイド、チームやコミュニティでの取り組みを、担当した範囲が分かる形で並べています。
 		</p>
 	</section>
 
@@ -31,7 +31,7 @@ const collabs = works.filter((w) => w.group === 'collab');
 						>
 					</li>
 					<li data-no="—">
-						<span><b>漢字脳</b>：和同開珎・四字熟語・手がかり想起の3つの遊びを、1日3問から楽しむ漢字パズル。ExpoによるiOS・Androidアプリ、問題データ、語彙帳、日々の記録と紹介サイトを開発しています。アプリは公開準備中で、LPでは和同開珎を試せます。</span>
+						<span><b>漢字脳</b>：iOS・Androidで公開中の漢字パズル。和同開珎・四字熟語・手がかり想起の3つの遊びを、1日3問から楽しめます。Expoによるアプリ実装、問題データ、語彙帳、日々の記録、広告と課金、紹介サイト、ストア公開まで担当しています。紹介サイトでは和同開珎を試せます。</span>
 					</li>
 					<li data-no="—">
 						<span
@@ -85,12 +85,12 @@ const collabs = works.filter((w) => w.group === 'collab');
 					<li>
 						<a href="https://kanjinou.googja.dev/" rel="noopener">
 							<b>漢字脳 アプリ紹介 ↗</b>
-							<span>開発中の漢字パズル。和同開珎のお試しも公開中。</span>
+							<span>遊び方とストアへの案内。和同開珎のお試しも公開中。</span>
 						</a>
 					</li>
 					<li>
 						<a href="https://apps.apple.com/jp/app/id6755319401" rel="noopener">
-							<b>App Store ↗</b>
+							<b>無限脳 App Store ↗</b>
 							<span>iPhone・iPad版の無限脳。</span>
 						</a>
 					</li>
@@ -99,8 +99,20 @@ const collabs = works.filter((w) => w.group === 'collab');
 							href="https://play.google.com/store/apps/details?id=com.sangraal.androidfirst&hl=ja"
 							rel="noopener"
 						>
-							<b>Google Play ↗</b>
+							<b>無限脳 Google Play ↗</b>
 							<span>Android版の無限脳。</span>
+						</a>
+					</li>
+					<li>
+						<a href={kanjinou.appStoreUrl} rel="noopener">
+							<b>漢字脳 App Store ↗</b>
+							<span>iPhone・iPad版の漢字脳。</span>
+						</a>
+					</li>
+					<li>
+						<a href={kanjinou.googlePlayUrl} rel="noopener">
+							<b>漢字脳 Google Play ↗</b>
+							<span>Android版の漢字脳。</span>
 						</a>
 					</li>
 				</ul>

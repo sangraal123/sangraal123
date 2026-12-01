@@ -62,6 +62,12 @@ export const brainInfinity = {
 	screenshotsCapturedJa: '2026年10月19日',
 };
 
+export const kanjinou = {
+	version: '1.0.1',
+	appStoreUrl: 'https://apps.apple.com/jp/app/id6822111714',
+	googlePlayUrl: 'https://play.google.com/store/apps/details?id=dev.googja.kanjinou&hl=ja',
+};
+
 /** トップと /works/ で共有する作品の索引。順番がそのまま通し番号になる。 */
 export const works: Work[] = [
 	{
@@ -79,7 +85,7 @@ export const works: Work[] = [
 		name: '漢字脳',
 		note: '和同開珎・四字熟語・手がかり想起を、1日3問から楽しむ漢字パズル',
 		stack: 'Expo / SQLite / Firebase',
-		status: '開発中',
+		status: `v${kanjinou.version}`,
 		href: 'https://kanjinou.googja.dev/',
 		external: true,
 	},

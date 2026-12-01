@@ -12,6 +12,7 @@
  * 文面を直す場所を1つに保つため。記事を足しても自動で付いてくる。
  */
 import Default from '@astrojs/starlight/components/Footer.astro';
+import { kanjinou } from '../data/site';
 ---
 
 <aside class="guide-cta" aria-labelledby="guide-cta-title">
@@ -37,9 +38,13 @@ import Default from '@astrojs/starlight/components/Footer.astro';
 		>
 	</div>
 	<p class="guide-cta__body">
-		Expoでは、和同開珎・四字熟語・手がかり想起を楽しむ「漢字脳」を開発中です。
-		<a href="https://kanjinou.googja.dev/" rel="noopener">漢字脳の紹介・お試し ↗</a>
+		このガイドと同じExpoでは、和同開珎・四字熟語・手がかり想起を楽しむ「漢字脳」もiOS・Androidで公開しています。
 	</p>
+	<div class="guide-cta__links">
+		<a href="https://kanjinou.googja.dev/" rel="noopener">漢字脳の紹介・お試し ↗</a>
+		<a href={kanjinou.appStoreUrl} rel="noopener">App Store ↗</a>
+		<a href={kanjinou.googlePlayUrl} rel="noopener">Google Play ↗</a>
+	</div>
 </aside>
 
 <Default><slot /></Default>

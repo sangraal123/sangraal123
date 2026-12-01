@@ -1,13 +1,13 @@
 ---
 import Base from '../layouts/Base.astro';
 import WorkList from '../components/WorkList.astro';
-import { works, phases, shots, businessJsonLd, brainInfinity } from '../data/site';
+import { works, phases, shots, businessJsonLd, brainInfinity, kanjinou } from '../data/site';
 ---
 
 <Base
 	bare
 	title="sangraal — Independent Mobile Product Studio"
-	description="脳トレゲーム「無限脳」をiOS・Androidで運営し、漢字パズル「漢字脳」を開発中のsangraal。AIを活用した企画・実装・ストア公開と、開発ガイド「VibeCode Mobile」を紹介します。"
+	description="脳トレゲーム「無限脳」と漢字パズル「漢字脳」をiOS・Androidで運営するsangraal。AIを活用した企画・実装・ストア公開と、開発ガイド「VibeCode Mobile」を紹介します。"
 >
 	<script type="application/ld+json" slot="head" set:html={JSON.stringify(businessJsonLd)} />
 
@@ -147,20 +147,22 @@ import { works, phases, shots, businessJsonLd, brainInfinity } from '../data/sit
 
 	<div class="band" id="kanjinou">
 		<div class="shell section">
-			<p class="label" data-reveal><b>—</b> In development</p>
+			<p class="label" data-reveal><b>—</b> Released</p>
 			<div class="section__body feature" data-reveal style="--reveal-delay:.09s">
 				<div>
-					<p class="status">開発中・公開準備中 — iOS / Android</p>
+					<p class="status">Version {kanjinou.version} — iOS / Android</p>
 					<h2 class="feature__name">漢字脳</h2>
 					<p class="lead">思い出すって、ちょっと、うれしい。</p>
 					<p class="lead">
-						4つの二字熟語をつなぐ「和同開珎」、読み・意味・用例に出会う「四字熟語」、覚えた言葉を選ぶ「手がかり想起」。3つの遊びを1日3問から楽しむ、大人の漢字パズルをExpoで開発しています。
+						4つの二字熟語をつなぐ「和同開珎」、読み・意味・用例に出会う「四字熟語」、覚えた言葉を選ぶ「手がかり想起」。3つの遊びを1日3問から楽しむ、大人の漢字パズルをExpoで開発し、iOS・Androidで公開しています。
 					</p>
 					<p class="lead">
-						本日の脳活、語彙帳、プレイカレンダーを用意。iPhone・iPad・Android向けの公開を準備しており、紹介サイトでは和同開珎をお試しいただけます。
+						本日の脳活、語彙帳、プレイカレンダーを備え、iPhone・iPad・Androidで配信中。紹介サイトでは和同開珎をお試しいただけます。
 					</p>
 					<div class="actions">
-						<a class="ulink" href="https://kanjinou.googja.dev/" rel="noopener">漢字脳の紹介・お試しへ<span aria-hidden="true">↗</span></a>
+						<a class="ulink" href="https://kanjinou.googja.dev/" rel="noopener">アプリ紹介・お試しへ<span aria-hidden="true">↗</span></a>
+						<a class="ulink" href={kanjinou.appStoreUrl} rel="noopener">App Store<span aria-hidden="true">↗</span></a>
+						<a class="ulink" href={kanjinou.googlePlayUrl} rel="noopener">Google Play<span aria-hidden="true">↗</span></a>
 					</div>
 				</div>
 				<figure class="plate">
@@ -192,7 +194,7 @@ import { works, phases, shots, businessJsonLd, brainInfinity } from '../data/sit
 			<div class="section__body" data-reveal style="--reveal-delay:.09s">
 				<h2 class="h2">コードだけでなく、<br />プロダクトの一生を扱う。</h2>
 				<p class="lead" style="margin-top: 1.75rem">
-					無限脳はFlutter・Flame、開発中の漢字脳はExpoで実装し、プロダクトに合わせて技術を選んでいます。
+					無限脳はFlutter・Flame、漢字脳はExpoで実装し、プロダクトに合わせて技術を選んでいます。
 				</p>
 				<p class="lead">
 					画面を実装して終わりにせず、Firebaseによるバックエンドと分析基盤、ストアへの提出、公開後の数字の確認と改善までを続けます。
