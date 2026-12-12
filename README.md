@@ -18,3 +18,8 @@ I build and run cross-platform apps for iOS, Android, and the web with **Flutter
 
 ![Stats](https://googja.dev/github-profile/stats.svg)
 ![Top Languages](https://googja.dev/github-profile/top-langs.svg)
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://googja.dev/github-profile/snake-dark.svg">
+  <img alt="A blue snake eating squares on my GitHub contribution calendar" src="https://googja.dev/github-profile/snake.svg" width="100%">
+</picture>
